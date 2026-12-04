@@ -2,3 +2,4 @@
 Carrera: Desarrollo de Sistemas de Informacion
 Semestre: VI
 Plato favorito: Ceviche
+Edad: 150 años
